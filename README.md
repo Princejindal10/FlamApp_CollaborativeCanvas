@@ -150,11 +150,6 @@ PORT=8080 npm start
 - Check that strokes have been drawn before attempting undo
 - Verify in browser console for any error messages
 
-## 📄 License
-
-MIT License - feel free to use this project for learning and development.
-
-## 🙏 Acknowledgments
 
 Built as a technical assessment demonstrating:
 - Real-time WebSocket communication
